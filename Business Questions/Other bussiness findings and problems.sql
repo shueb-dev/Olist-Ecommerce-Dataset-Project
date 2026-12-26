@@ -1,6 +1,6 @@
 /*
 =====================================
-Other Bussiness Findings and problems
+Other Business Findings and problems
 ======================================
 */
 

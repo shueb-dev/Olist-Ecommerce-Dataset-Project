@@ -4,11 +4,11 @@ Data Segmentation
 ==========================================================================
 
 Purposes:
-        -To group data into meaningful insights for targated insights
-		-For customer segmentations product categorizations and regional analysis
+        -To group data into meaningful insights for targeted insights
+		-For customer segmentation product categorizations and regional analysis
 
 SQL Functions Used: 
-                  -CASE -Defines custom segmentations logic
+                  -CASE -Defines custom segmentation logic
 				  -GROUP BY -Group Data into segments
 
 */

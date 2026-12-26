@@ -4,9 +4,9 @@ Step 2 Cumulative Analysis
 ============================
 
 Purposes:
-         -To calculate running total and moving averages for key metricks
+         -To calculate running total and moving averages for key metrics
 		 -To track performance overtime cumulatively
-		 -Usefull for groth analysis or analyzing long-time trends
+		 -Useful for growth analysis or analyzing long-time trends
 
 SQL Functions  Used:
                    -Window functions SUM() , AVG() OVER()
@@ -15,7 +15,7 @@ SQL Functions  Used:
 */
 
 --calculate the total sales per month 
---and running total that restarts evey year
+--and running total that restarts every year
 SELECT 
 order_month,
 revenue,

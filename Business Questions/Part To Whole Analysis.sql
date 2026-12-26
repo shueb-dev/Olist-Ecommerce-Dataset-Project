@@ -5,16 +5,16 @@ Part_to_Whole Analysis
 
 Purposes: 
         -To find proportions of each part relatively each part 
-		-To see categories contrbute the most overall
+		-To see categories contribute the most overall
 
 SQL Functions Used:
-                 Aggergate Functions : SUM() - Aggregates value per category
+                 Aggregate Functions : SUM() - Aggregates value per category
 				 Window Functions    : SUM() OVER() for overall total
 */
 
 --which payment method contribute the most overall payment value
 
-WITH payment_method_comparsion AS (
+WITH payment_method_comparison AS (
 SELECT 
 payment_type,
 SUM(payment_value) AS total_payment
@@ -26,7 +26,7 @@ GROUP BY payment_type
 SELECT 
 payment_type,
 total_payment,
-SUM(total_payment) OVER() AS overall_paymemt,
+SUM(total_payment) OVER() AS overall_payment,
 CONCAT(ROUND(total_payment / SUM(total_payment) OVER()  * 100,2),'%') AS payment_method_percentage
-FROM payment_method_comparsion
+FROM payment_method_comparison
 ORDER BY total_payment DESC

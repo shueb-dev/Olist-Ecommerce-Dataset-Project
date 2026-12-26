@@ -10,11 +10,11 @@ Change over time analysis
 ============================
 
 purposes :-To track trends and growth and changes in key metrics overtime
-          -For time series analysis and identifying seasonalities
+          -For time series analysis and identifying seasonality
 		  -To measure decline or growth over specific period
 
 SQL functions Used:
-           -Date Functions :DATETRUNC , DATEPART, FORMART ,YEAR AND MONTH
+           -Date Functions :DATETRUNC , DATEPART, FORMAT ,YEAR AND MONTH
 		   -Aggregate Functions : SUM() , COUNT() AND AVG()  
 */
 

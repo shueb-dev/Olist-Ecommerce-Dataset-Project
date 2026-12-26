@@ -5,12 +5,12 @@ Performance Analysis(YEAR OVER YEAR ANALYSIS , MONTH OVER MONTH ANALYSIS )
 
 Purposes :
           -To measure the performance of products , customers or regions overtime
-		  -For benchmaking and identifying high performing enteties
+		  -For benchmarking and identifying high performing entities
 		  -To Track yearly trends and growth
 
 SQL Functions Used:
                   -Window functions - LAG()  For accessing previous rows
-				                    - AVG()  Computes average values within partations
+				                    - AVG()  Computes average values within partitions
 									- CASE   Defines Conditional logic for key trends 
 */
 
