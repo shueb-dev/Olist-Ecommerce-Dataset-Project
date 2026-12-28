@@ -17,6 +17,11 @@ SQL Functions Used:
 /* Analyze the yearly performance of products by comparing their sales
 to both the average sales performance of the product and the previous year's sales */
 
+
+--Business Question:
+--How does each product category perform annually
+--compared with its historical average and previous year?
+
 WITH product_performance AS (
 SELECT 
 YEAR(o.order_purchase_timestamp) AS order_year,
@@ -40,12 +45,13 @@ current_sales - AVG(current_sales) OVER(PARTITION BY product_category_name) AS a
 CASE WHEN current_sales - AVG(current_sales) OVER(PARTITION BY product_category_name) < 0 THEN 'Below Avg'
      WHEN current_sales - AVG(current_sales) OVER(PARTITION BY product_category_name) > 0 THEN 'Above Avg'
 END AS avg_band,
-LAG(current_sales) OVER(ORDER BY order_year) AS previous_sales,
-current_sales - LAG(current_sales) OVER(ORDER BY order_year) AS py_diff,
+LAG(current_sales) OVER( ORDER BY order_year) AS previous_sales,
+current_sales - LAG(current_sales) OVER( ORDER BY order_year) AS py_diff,
 CASE WHEN current_sales - LAG(current_sales) OVER(ORDER BY order_year) < 0 THEN 'Decrease'
-     WHEN current_sales - LAG(current_sales) OVER(ORDER BY order_year) > 0 THEN 'Increase'
+     WHEN current_sales - LAG(current_sales) OVER( ORDER BY order_year) > 0 THEN 'Increase'
 	 ELSE 'No Change'
 END AS previous_year_change
 FROM product_performance
 ORDER BY order_year,product_category_name 
+
 
